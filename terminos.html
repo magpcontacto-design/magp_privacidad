@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Términos de Uso y Acuerdo de Licencia — M.A.G.P.</title>
+<style>
+  :root {
+    --bg: #F7F8FA;
+    --surface: #FFFFFF;
+    --surface-2: #EEF1F5;
+    --text: #1B2430;
+    --text-muted: #5B6779;
+    --border: #DFE4EA;
+    --accent: #2452C8;
+    --accent-soft: #E8EEFC;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0F172A;
+      --surface: #182234;
+      --surface-2: #1F2B40;
+      --text: #E7ECF3;
+      --text-muted: #9AA7BC;
+      --border: #2B394F;
+      --accent: #6C93F5;
+      --accent-soft: #22304B;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #0F172A;
+    --surface: #182234;
+    --surface-2: #1F2B40;
+    --text: #E7ECF3;
+    --text-muted: #9AA7BC;
+    --border: #2B394F;
+    --accent: #6C93F5;
+    --accent-soft: #22304B;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.65;
+    padding-inline: 20px;
+    padding-block: 48px 64px;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .marca-sello {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .marca-nombre {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    color: var(--text);
+  }
+
+  header.encabezado {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 28px;
+    margin-bottom: 36px;
+  }
+
+  .etiqueta {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 11px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(28px, 5vw, 38px);
+    line-height: 1.15;
+    text-wrap: balance;
+    margin: 0 0 10px;
+    color: var(--text);
+  }
+
+  .subtitulo {
+    color: var(--text-muted);
+    font-size: 15px;
+    max-width: 60ch;
+  }
+
+  .meta-fecha {
+    color: var(--text-muted);
+    font-size: 13.5px;
+    margin-top: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  section.bloque {
+    margin-bottom: 34px;
+  }
+
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--text);
+    margin: 0 0 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  h2 .num {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 2px 7px;
+    flex-shrink: 0;
+  }
+
+  p {
+    margin: 0 0 12px;
+    max-width: 66ch;
+    color: var(--text);
+  }
+
+  p.muted { color: var(--text-muted); }
+
+  ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    max-width: 62ch;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  .tarjeta {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+
+  .cuadricula-hechos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 18px 0 8px;
+  }
+
+  .hecho {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+
+  .hecho .titulo-hecho {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .hecho .texto-hecho {
+    font-size: 14.5px;
+    color: var(--text);
+  }
+
+  .no-lista li::marker { color: var(--accent); }
+
+  footer.pie {
+    border-top: 1px solid var(--border);
+    margin-top: 44px;
+    padding-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--text-muted);
+    font-size: 13.5px;
+  }
+
+  a { color: var(--accent); }
+
+  img { max-width: 100%; }
+
+  @media (max-width: 480px) {
+    body { padding-inline: 16px; }
+  }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap">
+</head>
+
+<body>
+
+<div class="page">
+  <div class="marca">
+    <div class="marca-sello">M</div>
+    <div class="marca-nombre">M.A.G.P.</div>
+  </div>
+
+  <header class="encabezado">
+    <span class="etiqueta">Términos de Uso</span>
+    <h1>Acuerdo de Licencia de Usuario Final y Términos de Uso</h1>
+    <p class="subtitulo">Manejo Autónomo de Gastos Personales — aplicación de escritorio (Windows) y móvil (Android) desarrollada por Miguel Angel Gutiérrez Vasquez. Versión gratuita, con funciones Premium opcionales.</p>
+    <p class="meta-fecha">Versión del acuerdo 1.2 · Última actualización: octubre de 2026</p>
+  </header>
+
+  <section class="bloque">
+    <p>Este Acuerdo de Licencia de Usuario Final ("Acuerdo") regula el uso de la aplicación M.A.G.P. — Manejo Autónomo de Gastos Personales ("el Software"), en sus versiones de escritorio y móvil, desarrollada por Miguel Angel Gutiérrez Vasquez ("el Titular"). Al instalar, acceder o usar el Software, el Usuario declara haber leído, entendido y aceptado este Acuerdo en su totalidad. Si no está de acuerdo con alguna de sus condiciones, debe abstenerse de usar el Software.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">1</span>Objeto y aceptación del Acuerdo</h2>
+    <p>Este Acuerdo regula la relación entre el Titular y toda persona que instale, acceda o use el Software ("el Usuario"). El uso del Software, en cualquiera de sus formas, implica la aceptación plena de este Acuerdo. El Titular podrá actualizarlo en el futuro conforme a la Cláusula 11.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">2</span>Definiciones</h2>
+    <ul>
+      <li>Software: la aplicación M.A.G.P., en sus versiones de escritorio y móvil, incluyendo sus actualizaciones.</li>
+      <li>Funciones Básicas: las funciones del Software que no son Funciones Premium (entre ellas el registro de ingresos y gastos, las formas de pago, los gastos fijos, el cierre de periodo, las metas de ahorro y los CDT, el balance anual, la gestión de perfiles, la Guía de inicio, las Cuentas por pagar —créditos, tarjetas, préstamos y compras en cuotas, con su plan de pago— y la pestaña Mis cuentas —cuentas con saldo, arqueo de efectivo y cuentas por cobrar—), de uso gratuito.</li>
+      <li>Funciones Premium: las funciones adicionales y opcionales descritas en la Cláusula 5, que requieren la compra de una licencia paga.</li>
+      <li>Contenido del Usuario: toda la información que el Usuario ingresa o carga al Software: datos financieros, facturas, documentos y cualquier otro dato.</li>
+      <li>Usuario Premium: el Usuario que haya adquirido la licencia paga ("M.A.G.P. Premium") para acceder a las Funciones Premium.</li>
+    </ul>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">3</span>Concesión de licencia</h2>
+    <p>3.1. Sujeto al cumplimiento de este Acuerdo, el Titular concede al Usuario una licencia de uso limitada, personal, no exclusiva, intransferible y revocable para instalar y usar el Software, exclusivamente para su gestión financiera personal.</p>
+    <p>3.2. Esta licencia NO incluye el derecho a copiar, modificar, distribuir, sublicenciar, vender, alquilar o poner el Software a disposición de terceros; realizar ingeniería inversa, descompilar o desensamblar el Software (salvo en la medida en que la ley lo permita expresamente); ni usar el nombre "M.A.G.P.", su logotipo o su identidad visual sin autorización previa y escrita del Titular.</p>
+    <p>3.3. Todos los derechos no concedidos expresamente en este Acuerdo quedan reservados al Titular.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">4</span>Funciones Básicas — uso gratuito</h2>
+    <p>4.1. Las Funciones Básicas del Software, es decir, todas las funciones que no sean Funciones Premium, incluidas todas las que estaban disponibles antes de la incorporación de estas, son y seguirán siendo de uso gratuito para todos los Usuarios, incluso después de que se incorporen las Funciones Premium descritas en la Cláusula 5.</p>
+    <p>4.2. El Titular podrá corregir errores, mejorar o modificar las Funciones Básicas sin que ello genere ningún costo para el Usuario.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">5</span>Funciones Premium (complemento opcional de pago)</h2>
+    <p>5.1. El Software incluye un conjunto de funciones adicionales y opcionales de pago ("Funciones Premium"), que a la fecha de este Acuerdo comprenden:</p>
+    <ul>
+      <li>Sincronización de la información entre el computador y la aplicación móvil a través de la red WiFi local del Usuario, directamente entre los dos dispositivos, de forma cifrada y sin pasar por internet ni por servidores. El emparejamiento de los dispositivos se hace con un código de un solo uso, escrito a mano o leído mediante un código QR que muestra el computador, sin que el Software acceda a la cámara del teléfono.</li>
+      <li>Adjuntar facturas y documentos de soporte (archivos PDF, PNG o JPG de hasta 20 MB) a los gastos, almacenados de forma cifrada dentro del Software.</li>
+      <li>Generación de reportes anuales (reporte completo en PDF, reporte básico en Excel y Paquete Fiscal en archivo .zip), organizados por fechas y con las facturas adjuntas.</li>
+      <li>Declaración de Renta: comparación de los valores registrados por el Usuario con los topes vigentes expresados en UVT, alertas cuando se acerquen o superen esos topes y un veredicto estimado de referencia sobre la posible obligación de declarar.</li>
+      <li>Lectura de extractos en PDF para crear Créditos (incluida la lectura por reconocimiento óptico de caracteres, OCR, de extractos escaneados en la versión de escritorio). La lectura se realiza en el propio computador del Usuario; el archivo PDF y su contraseña no se almacenan.</li>
+    </ul>
+    <p>5.2. Las Funciones Premium se adquieren mediante la compra del complemento "M.A.G.P. Premium" en la tienda oficial correspondiente a cada plataforma: Microsoft Store para la versión de escritorio y, cuando esté disponible, Google Play para la versión móvil. El precio, la moneda, los impuestos y las condiciones de compra son los que la tienda muestre al Usuario antes de que este confirme el pago.</p>
+    <p>5.3. El cobro, la facturación, los medios de pago y las solicitudes de reembolso son gestionados exclusivamente por la tienda correspondiente y se rigen por sus propias políticas. El Titular no recibe, no almacena ni tiene acceso a los datos de pago del Usuario.</p>
+    <p>5.4. El Software verifica la licencia Premium con la tienda y puede conservar en el dispositivo un registro temporal de esa verificación para permitir el uso de las Funciones Premium sin conexión durante un tiempo limitado; vencido ese tiempo, el Software volverá a consultar la licencia. La licencia está asociada a la cuenta de la tienda con la que fue adquirida y se rige, además, por las condiciones personales e intransferibles de la Cláusula 3.</p>
+    <p>5.5. Mientras no exista una licencia Premium activa, las Funciones Premium permanecen visibles dentro del Software, pero no muestran ni procesan datos. La ausencia de licencia Premium no limita ni afecta el uso de las Funciones Básicas.</p>
+    <p>5.6. El Titular podrá modificar el precio o el alcance de las Funciones Premium hacia el futuro, y notificará esos cambios con antelación razonable conforme a la Cláusula 11.2. Las Funciones Básicas no se verán afectadas por dichos cambios.</p>
+    </section>
+
+  <section class="bloque">
+    <h2><span class="num">6</span>Naturaleza de la herramienta: el Software no reemplaza a un contador ni presenta declaraciones</h2>
+    <p>6.1. El Software es una herramienta de organización y apoyo personal. NO reemplaza, sustituye ni equivale a los servicios de un contador público, asesor tributario o cualquier profesional autorizado.</p>
+    <p>6.2. El Software NO elabora, presenta, radica ni transmite declaraciones de renta ni ningún otro documento tributario ante la DIAN u otra autoridad. Su función se limita a organizar, calcular y presentar de forma clara la información que el propio Usuario suministra.</p>
+    <p>6.3. Los cálculos de saldo, topes y alertas relacionados con la eventual obligación de declarar renta, mencionados en la Cláusula 5.1, son estimaciones de referencia, basadas únicamente en los datos ingresados por el Usuario y en topes generales que el Titular procurará mantener actualizados, pero que pueden no reflejar la totalidad de las reglas, excepciones o circunstancias particulares aplicables a cada Usuario según la normativa tributaria vigente.</p>
+    <p>6.4. Es responsabilidad exclusiva del Usuario verificar, con un contador público o asesor tributario autorizado, si está obligado a declarar renta, así como la exactitud y completitud de cualquier declaración que finalmente presente. El Software es, en el mejor de los casos, un instrumento de apoyo para esa gestión — nunca su reemplazo.</p>
+    <p>6.5. La función de Créditos es una guía personal de organización. Los planes de pago, los repartos de dinero entre deudas y las fechas estimadas de salida de deudas son cálculos de referencia basados en los datos que ingresa el Usuario; no constituyen un acuerdo, una oferta ni una instrucción de pago, el Software no se comunica con bancos ni entidades financieras, no realiza pagos ni abonos, y las condiciones reales de cada crédito (intereses, cuotas, fechas y cargos) son las que fije la entidad correspondiente. Antes de confiar en los valores leídos de un extracto, el Usuario debe revisarlos y corregirlos.</p>
+    <p>6.6. La pestaña Mis cuentas se alimenta con los saldos, cuentas por cobrar y conteos de efectivo que el Usuario escribe y con los ingresos, gastos y movimientos que registra en el Software. El Software no se conecta a cuentas bancarias, no consulta saldos reales y no garantiza que coincidan con los de las entidades financieras.</p>
+    <p>6.7. Los saldos de las cuentas, los aportes y la estimación de las metas, y los rendimientos, la retención en la fuente y los valores al vencimiento de los CDT son cálculos de referencia basados únicamente en los datos que ingresa el Usuario. El Software no se conecta a bancos ni a entidades financieras y no reemplaza sus extractos: antes de contar un pago de rendimientos o un vencimiento, el Software pide al Usuario confirmar el valor real, y los valores, tasas, impuestos y fechas que rigen son los que informe la entidad correspondiente.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">7</span>Exactitud de la información y responsabilidad del Usuario</h2>
+    <p>7.1. El Software procesa y organiza únicamente la información que el Usuario ingresa voluntariamente. El Titular no verifica, audita ni garantiza la exactitud, vigencia o veracidad de esa información.</p>
+    <p>7.2. Cualquier cálculo, reporte, saldo o alerta generado por el Software depende directamente de la calidad y exactitud de los datos ingresados por el Usuario. Es responsabilidad del Usuario mantener su información actualizada y correcta.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">8</span>Datos del Usuario y privacidad</h2>
+    <p>8.1. El Contenido del Usuario (datos financieros, facturas y demás información ingresada) es y seguirá siendo propiedad exclusiva del Usuario.</p>
+    <p>8.2. El tratamiento y la protección de esa información se describen en el manual de usuario del proyecto. El Software funciona de forma local en el dispositivo del Usuario y el Contenido del Usuario no se envía a servidores del Titular. Las únicas comunicaciones externas del Software son: (a) la verificación de la licencia Premium con la tienda correspondiente; (b) la descarga del valor vigente de la UVT desde un archivo público publicado por el Titular, sin enviar ningún dato del Usuario; y (c) la sincronización WiFi de las Funciones Premium, que se realiza directamente entre los dispositivos del Usuario, de forma cifrada y dentro de su red local. Los extractos en PDF que el Usuario seleccione se leen y procesan únicamente en su propio dispositivo (incluido el OCR); el archivo no se copia ni se almacena en el Software, la contraseña que el Usuario escriba para abrirlo no se guarda, y de él solo se conservan los valores que el Usuario confirme al crear el crédito.</p>
+    <p>8.3. El Usuario es responsable de conservar copias de seguridad de su información y de proteger el acceso físico a su dispositivo y a su PIN de acceso. Para facilitarlo, el Software incluye, sin costo, una función de copia de seguridad que guarda un archivo cifrado en la ubicación que el Usuario elija, y permite restaurarlo; el Titular no recibe, almacena ni tiene acceso a esas copias, y su conservación es responsabilidad del Usuario.</p>
+    <p>8.4. Como medida de seguridad, el Software bloquea temporalmente el acceso a un perfil (“softban”) después de varios intentos fallidos consecutivos de PIN, y ese bloqueo se extiende automáticamente si los intentos fallidos continúan. Este bloqueo es una medida de protección del propio perfil y no genera responsabilidad alguna para el Titular por la imposibilidad temporal de acceso que de él se derive.</p>
+    <p>8.5. Si el Usuario agota los intentos disponibles para responder su pregunta de seguridad, el Software le indicará que debe contactar al Titular a través de <a href="mailto:magp.contacto@gmail.com">magp.contacto@gmail.com</a> para solicitar el restablecimiento manual del PIN de ese perfil. Los primeros dos (2) restablecimientos manuales de PIN por perfil son gratuitos; a partir del tercer restablecimiento sobre un mismo perfil, cada restablecimiento adicional tendrá un costo, que el Titular informará al Usuario antes de realizarlo.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">9</span>Propiedad intelectual</h2>
+    <p>9.1. El Software, su código fuente, diseño, estructura, nombre "M.A.G.P." y demás elementos asociados son propiedad exclusiva del Titular y están protegidos por las normas de propiedad intelectual aplicables.</p>
+    <p>9.2. Este Acuerdo no transfiere ningún derecho de propiedad intelectual al Usuario; únicamente concede la licencia de uso descrita en la Cláusula 3.</p>
+    <p>9.3. El Software incluye componentes de terceros distribuidos bajo sus propias licencias de código abierto, que se mantienen vigentes y no son modificadas por este Acuerdo: Tesseract OCR (licencia Apache 2.0), usado para leer extractos escaneados en la versión de escritorio; y segno (licencia BSD de 3 cláusulas), usada para generar el código QR de emparejamiento. Los avisos y textos de licencia de estos componentes se incluyen junto con el Software.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">10</span>Garantías y exclusión de responsabilidad</h2>
+    <p>10.1. El Software se entrega "tal cual" ("as is") y "según disponibilidad", sin garantías de ningún tipo, expresas o implícitas, incluyendo, sin limitarse a, garantías de funcionamiento ininterrumpido, ausencia de errores, o idoneidad para un propósito particular.</p>
+    <p>10.2. En la máxima medida permitida por la ley, el Titular no será responsable por daños directos, indirectos, incidentales o consecuenciales derivados del uso o la imposibilidad de uso del Software, incluyendo, sin limitarse a, pérdida de datos, sanciones, intereses o perjuicios derivados de una declaración de renta incorrecta, tardía u omitida.</p>
+    <p>10.3. Nada en esta cláusula pretende excluir responsabilidades que no puedan excluirse conforme a la ley aplicable.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">11</span>Modificaciones al Software y a este Acuerdo</h2>
+    <p>11.1. El Titular podrá modificar, actualizar, agregar o discontinuar funciones del Software en cualquier momento.</p>
+    <p>11.2. El Titular podrá actualizar este Acuerdo. Los cambios sustanciales — en particular, los cambios en el precio o en el alcance de las Funciones Premium — se notificarán a los Usuarios antes de entrar en vigencia. El uso continuado del Software después de dicha notificación implica la aceptación de los cambios.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">12</span>Vigencia y terminación</h2>
+    <p>12.1. Este Acuerdo estará vigente mientras el Usuario use el Software.</p>
+    <p>12.2. El Usuario puede terminar este Acuerdo en cualquier momento desinstalando el Software y eliminando su información.</p>
+    <p>12.3. El Titular podrá suspender o restringir el acceso al Software ante un uso indebido, fraudulento o contrario a este Acuerdo.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">13</span>Ley aplicable y jurisdicción</h2>
+    <p>Este Acuerdo se rige por las leyes de la República de Colombia. Cualquier controversia derivada de este Acuerdo se someterá a los jueces y tribunales competentes de Colombia, sin perjuicio de los mecanismos de resolución de conflictos que las partes puedan acordar.</p>
+  </section>
+
+  <section class="bloque">
+    <h2><span class="num">14</span>Contacto</h2>
+    <p>Para consultas relacionadas con este Acuerdo, el Usuario puede contactar al Titular a través de: <a href="mailto:magp.contacto@gmail.com">magp.contacto@gmail.com</a>.</p>
+  </section>
+
+  <section class="bloque">
+    <p><strong>Nota del desarrollador:</strong> M.A.G.P. es gratis en todas sus funciones básicas y seguirá siéndolo. Las funciones Premium son opcionales e incluyen la sincronización por WiFi local, el almacenamiento de facturas, los reportes, el apoyo para la Declaración de Renta y la lectura de extractos en PDF. Las Cuentas por pagar (créditos), Mis cuentas, las metas, los CDT y la Guía de inicio son gratuitos. M.A.G.P. es un programa solo de ayuda para organizar información: nunca es un reemplazo del contador ni una presentación oficial de la declaración de renta.</p>
+  </section>
+
+  <footer class="pie">
+    <span>M.A.G.P. — Manejo Autónomo de Gastos Personales</span>
+    <span><a href="index.html">Política de privacidad</a> · Contacto: <a href="mailto:magp.contacto@gmail.com">magp.contacto@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
