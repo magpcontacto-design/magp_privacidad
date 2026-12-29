@@ -248,7 +248,7 @@
     <span class="etiqueta">Política de Privacidad</span>
     <h1>Cómo maneja M.A.G.P. sus datos</h1>
     <p class="subtitulo">Manejo Autónomo de Gastos Personales — aplicación de escritorio (Windows) y móvil (Android) desarrollada por Miguel Angel Gutiérrez Vasquez.</p>
-    <p class="meta-fecha">Versión 1.2 · Última actualización: noviembre de 2026</p>
+    <p class="meta-fecha">Versión 1.2.3 (computador) y 1.2.2 (celular) · Última actualización: diciembre de 2026</p>
   </header>
 
   <div class="cuadricula-hechos">
@@ -277,7 +277,7 @@
     <ul>
       <li>Ingresos, gastos (con su fecha y forma de pago), gastos fijos, metas de ahorro y movimientos entre cuentas.</li>
       <li>Sus cuentas («Mis cuentas»): nombre, tipo y saldo de sus bancos y billeteras, el efectivo que cuenta y el dinero que le deben.</li>
-      <li>Créditos y tarjetas, con sus cuotas y pagos, y sus CDT (banco, monto, tasa, fechas, pagos de rendimientos y vencimiento).</li>
+      <li>Créditos, tarjetas de crédito y cupos (por ejemplo, Addi o Sistecrédito), con sus compras, cuotas y pagos, y sus CDT (banco, monto, tasa, fechas, pagos de rendimientos y vencimiento).</li>
       <li>Las respuestas de la Guía de inicio que usa para dejar organizado su perfil, y sus ajustes (por ejemplo, los días de pago o el tema de colores).</li>
       <li>Si usa las funciones Premium, las facturas o documentos de soporte que adjunte.</li>
     </ul>
@@ -293,6 +293,7 @@
         <li><strong>Cifrado en reposo.</strong> En el computador, la base de datos se cifra con SQLCipher. En el celular, la aplicación guarda además una copia cifrada (AES, mediante Fernet) que se actualiza cada vez que se guarda.</li>
         <li><strong>El PIN nunca se guarda en texto plano.</strong> Se almacena como un hash SHA-256 irreversible; ni siquiera el Titular puede conocer su PIN a partir de esa información.</li>
         <li><strong>Bloqueo por seguridad.</strong> Tras varios intentos fallidos de PIN, el perfil se bloquea temporalmente. En el celular, la sesión se cierra sola después de unos minutos sin uso.</li>
+        <li><strong>Registro de cambios, solo en su equipo.</strong> Para ayudar a encontrar fallos, la aplicación anota cuándo cambia la cuenta o el medio de pago de un registro, de cuál a cuál y desde qué parte de la aplicación (sin valores ni descripciones de gastos). Se guarda cifrado dentro de la misma base de datos, no se sincroniza entre sus equipos, nunca se envía a nadie y se borra solo después de 30 días.</li>
       </ul>
     </div>
   </section>
@@ -314,7 +315,7 @@
     <h2><span class="num">5</span>Su control sobre sus datos</h2>
     <ul>
       <li><strong>Eliminar.</strong> Puede eliminar un gasto, una cuenta o su perfil completo en cualquier momento desde la aplicación. Eliminar el perfil borra todo su historial y no se puede deshacer.</li>
-      <li><strong>Copia de seguridad.</strong> Con «💾 Respaldo de mi información» puede guardar una copia cifrada de sus perfiles en el lugar que usted elija (una carpeta, una memoria USB o la tarjeta del celular) y restaurarla después. La copia la guarda usted; el Software no la sube a internet.</li>
+      <li><strong>Copia de seguridad.</strong> Con «💾 Respaldo de mi información» puede guardar una copia cifrada de sus perfiles en el lugar que usted elija (una carpeta, una memoria USB o la tarjeta del celular) y restaurarla después. La copia la guarda usted; el Software no la sube a internet. Para guardarla o restaurarla, la aplicación pide el PIN de uno de sus perfiles.</li>
       <li>Como la información está solo en sus dispositivos, usted es responsable de conservar sus propias copias de seguridad.</li>
     </ul>
   </section>
@@ -322,7 +323,8 @@
   <section class="bloque">
     <h2><span class="num">6</span>Contacto, comentarios y restablecimiento de PIN</h2>
     <p>El botón «📨 Reportar fallos o enviar comentarios» abre su propio programa de correo con un mensaje ya armado para <a href="mailto:magp.contacto@gmail.com">magp.contacto@gmail.com</a>, que incluye la versión de la aplicación. La aplicación no envía nada sola: usted completa el mensaje, decide qué adjuntar y si lo envía. No envíe su PIN ni datos de sus cuentas bancarias.</p>
-    <p>Si olvida su PIN y agota los intentos de su pregunta de seguridad, puede escribir al mismo correo para solicitar el restablecimiento. Este proceso solo reemplaza su PIN y su pregunta de seguridad por unos valores genéricos temporales para que pueda volver a entrar y definir los suyos; en ningún momento el Titular ve, exporta ni recibe su información financiera.</p>
+    <p>Si olvida su PIN y agota los intentos de su pregunta de seguridad, la aplicación le muestra un número de solicitud. Si lo envía al mismo correo junto con el nombre de su perfil, recibirá un código de desbloqueo que le permite definir un PIN nuevo en su propio dispositivo. Para generar ese código solo se usan el número de solicitud y el nombre del perfil: el Titular no ve, no exporta ni recibe su información financiera.</p>
+    <p>Solo para versiones anteriores que no muestran el número de solicitud, el restablecimiento requiere que usted, si así lo decide, envíe una copia de seguridad. En ese caso el Titular usa la copia únicamente para restablecer el PIN, le devuelve el archivo y borra la copia recibida.</p>
     <p class="muted">El botón «📱 ¿Desea probar la app de Android?» solo abre en su navegador páginas públicas de Google (el grupo de testers y Google Play); el Software no envía ningún dato en ese paso.</p>
   </section>
 
